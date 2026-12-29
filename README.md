@@ -12,6 +12,7 @@ Aplikacja webowa umożliwiająca zarządzanie katalogiem monet.
 - Filtrowanie po kraju
 - Dodawanie nowych danych
 - Usuwanie rekordów
+- aktualizowanie rekordów po kliknięciu na flagę państwa
 
 ## Uruchomienie (XAMPP)
 1. Pobierz repozytorium.
