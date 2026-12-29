@@ -229,12 +229,6 @@ if (isset($_POST['aktkraj'], $_POST['aktnominal'], $_POST['aktnr_kat'], $_POST['
             odkrywane.style = "display: table-row;"
         }
 
-        function unhid(id) {
-            let ukrywane = document.getElementById(id)
-            ukrywane.style = "display: table-row;"
-            let odkrywane = document.getElementById('akt' + id)
-            odkrywane.style = "display: none;"
-        }
     </script>
 </body>
 
